@@ -1,0 +1,27 @@
+<!-- Print the reverse of a given number using a while loop -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let numToReverse = parseInt(prompt("Enter a number:"));
+        let reversed = 0;
+
+        while (numToReverse !== 0) {
+            reversed = reversed * 10 + (numToReverse % 10);
+            numToReverse = Math.floor(numToReverse / 10);
+        }
+        console.log("Reversed number:", reversed);
+
+
+    </script>
+</body>
+
+</html>
